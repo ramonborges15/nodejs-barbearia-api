@@ -146,3 +146,4 @@ npm run db:migrate
 npm run db:seed
 npm run dev
 ```
+Setup feito por Rômulo em 30/12
